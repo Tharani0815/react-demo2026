@@ -3,7 +3,7 @@ name: React Demo for Pull Request
 on:
   pull_request:
     branches:
-      - main
+      - 01-feature
 
 jobs:
   pr-lint:
