@@ -15,6 +15,13 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: "24"
+
+      - name: Install Dependencies
+        run: npm install
+      - name: Run lint
+        run: npm run lint
+
+      - name: Run build
           cache: npm
 
       - name: Install all the dependencies
